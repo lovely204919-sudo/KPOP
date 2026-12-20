@@ -1,4 +1,4 @@
-/* Verified editorial snapshot: 2026-12-14 KST. Sources listed in MARKET_SOURCES. */
+/* Verified editorial snapshot: 2026-12-21 KST. Sources listed in MARKET_SOURCES. */
 'use strict';
 const MARKET_SOURCES = [
  {name:'K-pop Today / 공식·보도 구분 캘린더', url:'https://k-poptoday.com/en/'},
@@ -27,7 +27,25 @@ const MARKET_SOURCES = [
  {name:'헤럴드경제 / 멜론·지니·플로 빌보드 연동 (2026.12.11)', url:'https://biz.heraldcorp.com/article/10966523'},
  {name:'데일리안 / 겨울 시즌송 카탈로그 (2026.12.10)', url:'https://www.dailian.co.kr/news/view/1725026/'},
  {name:'일간스포츠 / 베스티 역주행 (2026.12.10)', url:'https://isplus.com/article/view/isp202612090054'},
- {name:'아시아경제 / AI 학습료 협상 (2026.12.14)', url:'https://view.asiae.co.kr/article/2026121400242385864'}
+ {name:'아시아경제 / AI 학습료 협상 (2026.12.14)', url:'https://view.asiae.co.kr/article/2026121400242385864'},
+ {name:'KpopComebacks / 12월 발매 캘린더 (2026.12.20 갱신)', url:'https://www.kpopcomebacks.com/calendar/2026/12/'},
+ {name:'K-POP TODAY / 이번 주 컴백 일정 12/21~12/27', url:'https://k-poptoday.com/this-week'},
+ {name:'이투데이 / IU 정규 6집 Unknown Person 트랙리스트 (2026.12.21)', url:'https://www.etoday.co.kr/news/view/2663175'},
+ {name:'뉴스엔 / ZEROBASEONE 미니 7집 FINE CONTROL (2026.12.21)', url:'https://www.newsen.com/news_view.php?uid=202612210731322410'},
+ {name:'Soompi / ONF 미니 10집 NOCTURNE 트레일러 (2026.12.21)', url:'https://www.soompi.com/article/1898790wpp/watch-onf-announces-comeback-with-intense-trailer-for-nocturne'},
+ {name:'연합뉴스 / 엠씨더맥스 파문 piece#1 (2026.12.16)', url:'https://www.yna.co.kr/view/AKR20261216055700005'},
+ {name:'전자신문 / 장범준 정규 6집 나의 정원 (2026.12.16)', url:'https://www.etnews.com/20261216000199'},
+ {name:'엠포인사이트 / 폴 블랑코 24h (2026.12.21)', url:'https://m4insight.kr/View.aspx?No=4367165'},
+ {name:'전자신문 / 앳하트 미니 2집 Dear. Eve (2026.12.18)', url:'https://www.etnews.com/20261218000133'},
+ {name:'연합뉴스 / 보이드태그 프리데뷔 (2026.12.14)', url:'https://www.yna.co.kr/view/AKR20261214056500005'},
+ {name:'뉴스핌 / 원더어택 데뷔 싱글 DEAR TOMORROW (2026.12.18)', url:'https://www.newspim.com/news/view/20261218001063'},
+ {name:'연합뉴스 / 딘 싱글 2:22 (2026.12.17)', url:'https://www.yna.co.kr/view/AKR20261217175900005'},
+ {name:'Suno / v6.1·v6.1-wild 공개 (2026.12.14)', url:'https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration'},
+ {name:'Billboard / Spotify AI 리믹스 수익 구조 (2026.12.16)', url:'https://www.billboard.com/pro/how-payments-from-spotify-ai-remixing-will-work/'},
+ {name:'이데일리 / 유튜브 뮤직 전체 AI 음원 구독 정산 제외 (2026.12.17)', url:'https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03066806645679504'},
+ {name:'CopyrightNow / Wise Music, Suno·Anthropic 제소 (2026.12.19)', url:'https://copyrightnow.com/news/wise-music-v-suno-ai-music-training-outputs-1201-cmi-copyright-complaint-ndcal/'},
+ {name:'뉴스웍스 / 김재원 의원 AI 음원 유통 제한 검토 (2026.12.18)', url:'https://www.newsworks.co.kr/news/articleView.html?idxno=907366'},
+ {name:'뉴시스 / 인트랙트 멜론 신곡 AI 탐지 114곡 (2026.12.7)', url:'https://www.newsis.com/view/NISX20261207_0003899148'}
 ];
 const MARKET_RELEASES = [
  ['2026-01-16','ENHYPEN','THE SIN : VANISH','Mini album','2026-01-16','https://www.tenasia.com/music/2026011650354'],
@@ -101,24 +119,58 @@ const MARKET_RELEASES = [
  ['2026-12-14','JEONGHAN X RYOSUKE YAMADA','Afterglow','Digital single (duet)','2026-12-14','https://k-poptoday.com/en/item/jeonghan-yamada-ryosuke-afterglow'],
  ['2026-12-14','PARK JI HYUN','이 밤의 부르스','Digital single (trot)','2026-12-14','https://www.mydaily.co.kr/page/view/2026121408060438395'],
  ['2026-12-14','KO1KEYZ','White Love','Winter single (JP/KR ver.)','2026-12-14','https://www.etnews.com/20261214000005'],
+ ['2026-12-14','BOYFRIEND','겨울의 속도 (Our Winter)','Digital single','2026-12-14','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-14','BRANDNEW MUSIC','BRANDNEW YEAR 2026 : A BRANDNEW YESTERDAY','Label digital single','2026-12-14','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-14','FIVE O ONE','For Your Love','Digital single','2026-12-14','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-14','U-KNOW (TVXQ)','Midnight Magic','Japanese digital single','2026-12-14','https://www.kpopcomebacks.com/calendar/2026/12/'],
  ['2026-12-15','KIM GUN MO','솔파미레도시라솔','Digital single','2026-12-15','https://k-poptoday.com/en/item/kim-gun-mo-solpamiredo-sirasol'],
  ['2026-12-15','SOLJI (EXID)','아이야','Digital single','2026-12-15','https://m.news.nate.com/view/20261208n18192'],
  ['2026-12-15','HEART OF WOMAN','하얀 겨울','Remake digital single','2026-12-15','https://www.cbci.co.kr/news/articleView.html?idxno=634347'],
  ['2026-12-15','LEE CHANGSUB (BTOB)','내가 죽으려고 생각한 것은','Remake digital single','2026-12-15','https://sports.khan.co.kr/article/202612071023013'],
+ ['2026-12-15','ILHOON','Doctor','Single','2026-12-15','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-15','Forestella','This is our Christmas','Digital single','2026-12-15','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-15','JEONG DONGWON','눈사람','Digital single','2026-12-15','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-15','Sik-K & Lil Moshpit','ANTIHERO','Studio album','2026-12-15','https://www.kpopcomebacks.com/calendar/2026/12/'],
  ['2026-12-16','SUPER JUNIOR-D&E','FACE CHECK','Pre-release digital single','2026-12-16','https://www.soompi.com/article/1895346wpp/super-junior-de-announces-comeback-schedule-for-studio-album-the-15-15-part-1'],
+ ['2026-12-16','KIM YEON WOO','REVERSE','Album (debut 30th anniv.)','2026-12-16','https://www.newsen.com/news_view.php?uid=202612160854560410'],
+ ['2026-12-16','ONE PACT','OUR SEASON (말은 안 돼도)','Digital single','2026-12-16','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-16','BE\'O','잘자 (Feat. ASH ISLAND)','Digital single','2026-12-16','https://www.kpopcomebacks.com/calendar/2026/12/'],
  ['2026-12-17','Stray Kids','SKZ-REPLAY 2026 Pt.2','Digital album (21 tracks)','2026-12-17','https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2'],
  ['2026-12-17','TIM','As Much as I Loved (Re:Tim)','Digital single (remake)','2026-12-17','https://sports.khan.co.kr/en/article/202612111842007/'],
+ ['2026-12-17','DEAN','2:22','Single (double title XOXO / 90s Cristal)','2026-12-17','https://www.yna.co.kr/view/AKR20261217175900005'],
+ ['2026-12-17','KIM SUNGKYU (INFINITE)','Break The Silence','Digital single','2026-12-17','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-17','VERIVERY & EVNNE','소원의 밤 (Night for Hope)','Collaboration single','2026-12-17','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-17','MINYOUNG (BBGIRLS)','매일이 크리스마스 (Happy Christmas)','Digital single','2026-12-17','https://www.kpopcomebacks.com/calendar/2026/12/'],
  ['2026-12-18','H//PE Princess','ARCH//PE 365','Special mini album (1st anniv.)','2026-12-18','https://wmg.jp/hiipe-princess/news/108251'],
- ['2026-12-21','UDTT','UDTT\'s Winter Story','Winter release (title TBA)','2026-12-21','https://sports.khan.co.kr/en/article/202611260951007/'],
+ ['2026-12-18','ILLIT','Pop (Holiday Ver.)','Remix single','2026-12-18','https://enews.imbc.com/M/Detail/528597'],
+ ['2026-12-18','WONHO','Blinded By Yellow','Digital single','2026-12-18','https://www.etnews.com/20261218000176'],
+ ['2026-12-18','NIve','Christmases','EP','2026-12-18','https://www.kpopscope.com/articol/illit-pop-holiday-nive-christmases-18-decembrie-2026?lang=ko'],
+ ['2026-12-18','김창열','별빛 아래 구름 따라','Digital single','2026-12-18','https://www.fnnews.com/news/202612101742565778'],
+ ['2026-12-18','BEGRITZ','한여름에 쌓인 눈처럼 우리 사이도 다 녹았어 (Snow in Summer)','Digital single','2026-12-18','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-18','GooseBumps','DAMMIT','Single','2026-12-18','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-18','Baby DONT Cry','DAYBREAK','Japanese pre-release single','2026-12-18','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-19','진진경','꽃보다 더 귀한 너','Digital single','2026-12-19','https://www.sportsworldi.com/newsView/20261217508069'],
+ ['2026-12-20','장범준','나의 정원','Studio album (6th LP, 18 tracks)','2026-12-20','https://www.etnews.com/20261216000199'],
+ ['2026-12-20','Paul Blanco','24h','EP (7 tracks)','2026-12-20','https://m4insight.kr/View.aspx?No=4367165'],
+ ['2026-12-21','M.C the MAX','파문(波紋) piece#1','Album (10th LP project part 1)','2026-12-21','https://www.yna.co.kr/view/AKR20261216055700005'],
+ ['2026-12-21','UDTT','우당탕탕 소녀단의 겨울이야기','Special album','2026-12-21','https://sports.khan.co.kr/en/article/202611260951007/'],
+ ['2026-12-21','김규종·정아·제니스','Merry Christmas To You','Digital single','2026-12-21','https://k-poptoday.com/item/kim-kyu-jong-jung-ah-zenith-merry-christmas-to-you'],
+ ['2026-12-21','HONG JIN YOUNG','잘했어요','Digital single','2026-12-21','https://www.kpopcomebacks.com/calendar/2026/12/'],
  ['2026-12-22','ITZY','ALL IN','Japanese best album (digital)','2026-12-22','https://k-poptoday.com/en/item/itzy-japan-premium-best-all-in'],
  ['2026-12-22','Moon Byul','BDAY RECORD : 1222','Single album','2026-12-22','https://k-poptoday.com/en/item/moonbyul-bday-record-1222'],
- ['2027-01-04','IU','Unknown Person','Studio album (6th LP)','2027-01-04','https://www.etoday.co.kr/news/view/2660255'],
+ ['2026-12-28','VOID TAG','Lost in SEOUL city','Pre-debut digital single','2026-12-14','https://www.yna.co.kr/view/AKR20261214056500005'],
+ ['2026-12-29','BAE JIN YOUNG','26','Single','2026-12-18','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2026-12-29','WOOAH','Wish With W : Vol.5 — STRANGE','Single album','2026-12-19','https://www.kpopcomebacks.com/calendar/2026/12/'],
+ ['2027-01','ONF','NOCTURNE','Mini album (10th, date TBA)','2026-12-21','https://www.soompi.com/article/1898790wpp/watch-onf-announces-comeback-with-intense-trailer-for-nocturne'],
+ ['2027-01-04','IU','Unknown Person','Studio album (6th LP, 12 tracks · title Good girl recipe)','2026-12-21','https://www.etoday.co.kr/news/view/2663175'],
  ['2027-01-04','SUPER JUNIOR-D&E','THE 15/15 Part 1','Studio album (2nd LP)','2027-01-04','https://www.soompi.com/article/1895346wpp/super-junior-de-announces-comeback-schedule-for-studio-album-the-15-15-part-1'],
+ ['2027-01-04','WONDER ATTACK','DEAR TOMORROW','Debut single','2026-12-18','https://www.newspim.com/news/view/20261218001063'],
  ['2027-01-06','NouerA','TOAST','Mini album','2027-01-06','https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser'],
  ['2027-01-11','oftheblue','out of the blue','Debut mini album','2027-01-11','https://www.allkpop.com/article/2026/11/jyp-entertainments-new-boy-group-oftheblue-to-make-official-debut-on-january-11'],
  ['2027-01-13','AEN','TELEPATHY','Single album','2027-01-13','https://www.kmib.co.kr/article/20261126500952'],
  ['2027-01-14','HWIYOUNG (SF9)','TBA','Mini album','2027-01-14','https://www.topstarnews.net/news/articleView.html?idxno=16288241'],
- ['2027-01-18','ZEROBASEONE','New album (title TBA)','Studio album','2027-01-18','https://www.koreajoongangdaily.com/entertainment/new-zerobaseone-album-to-release-in-january/12985455'],
+ ['2027-01-18','ZEROBASEONE','FINE CONTROL','Mini album (7th, 5-member)','2026-12-21','https://www.newsen.com/news_view.php?uid=202612210731322410'],
+ ['2027-01-18','AtHeart','Dear. Eve','Mini album (2nd)','2026-12-18','https://www.etnews.com/20261218000133'],
  ['2027-01-19','Baby DONT Cry','DAYBREAK / Replay -Japanese ver.-','Japanese single','2027-01-19','https://kpopdex.com/schedules'],
  ['2027-01-20','xikers','JOY!','Japanese single','2027-01-20','https://k-remix.com/en/kpop/comebacks/'],
  ['2027-01-27','ALPHA DRIVE ONE','青春同盟 / アカツキ','Japanese single','2027-01-27','https://k-remix.com/en/kpop/comebacks/'],
@@ -148,6 +200,8 @@ const MARKET_DEBUTS = [
  ['2026-11-09','A2O SOUL','A2O Entertainment','boy'],
  ['2026-11-27','WINKX','Titan Content (버추얼)','boy'],
  ['2026-12-13','RIIVET','소속사 확인 필요','girl'],
+ ['2026-12-28','VOID TAG','에이스토리 (프리데뷔)','boy'],
+ ['2027-01-04','WONDER ATTACK','마카로니뮤직엔터테인먼트','boy'],
  ['2027-01-11','oftheblue','JYP Entertainment (SQU4D)','boy']
 ].map(([date,name,agency,gender])=>({date,name,agency,gender,source:'https://kpopping.com/categories/debut/2026'}));
 const MARKET_TRENDS = [
@@ -156,17 +210,20 @@ const MARKET_TRENDS = [
  {tag:'UK Garage / 90s House', title:'클럽 문법의 팝화', detail:'KiiiKiii "404 (New Era)"(2026.01)가 UK 개러지·UK 하우스를 전면에 세운 사례. 126 BPM 전후의 스테디 그루브에 토크싱잉과 콜앤리스폰스를 얹는 방식', bpm:'124–132 BPM', usage:'2-step 스네어 · 사이드체인 베이스 · 토크싱잉 벌스 · 짧은 룸 리버브'},
  {tag:'Hyperpop / Digicore', title:'살짝 깨진 전자 질감', detail:'JUSTB "SNOW ANGEL"처럼 하이퍼팝·디지코어를 직접 쓰는 팀이 늘었고, Yves "Cute & Anxiety"(11.20)는 하이퍼팝→하우스팝→트립합으로 건너가는 5곡 EP. 대형 그룹은 이를 팝적으로 순화해 "약간 깨진 전자감"으로 흡수(2026 보도)', bpm:'128–160 BPM (제안)', usage:'피치 시프트 보컬 · 글리치 노이즈 · 과압축 드럼 · 급전환 섹션'},
  {tag:'Vocal-forward R&B', title:'벌거벗은 보컬, 미니멀 프로덕션', detail:'Mark Lee "WINDMILL"(2026.12.04, 12곡)은 대부분 곡을 보컬 전면의 간결한 프로덕션으로 구성. TAEYEON 4집 "Unspecial"(11.30, 12곡)도 R&B·베드룸 팝·팝 소울·하우스 팝을 한 앨범에 담았고, CODE KUNST 6집 "Prankstar"(12.03, R&B/소울)는 게스트 보컬을 얹는 방식', bpm:'76–108 BPM (제안)', usage:'Rhodes · 단선적 드럼 · 보컬 더블링 · 넓은 스테레오'},
- {tag:'Seasonal / Live Band', title:'겨울 시즌 싱글과 밴드 사운드', detail:'12월에 ONF "White"(빅밴드 리메이크), AKMU "손님", CHUU "Christmas Tree", LISA "Christmas Came Early" 등 시즌 싱글이 집중. HYUKOH "33"(11.25, 14곡·73분)과 N.Flying 겨울 싱글처럼 밴드 축도 강하다. 12.13 육성재 "발걸음", 12.14 코이키즈 "White Love"(JP·KR 버전), 12.15 하트오브우먼 "하얀 겨울"·이창섭 "내가 죽으려고 생각한 것은" 리메이크까지 시즌·리메이크 싱글이 이어지고, tripleS Aura 발라드 유닛도 함께 움직임. 멜론 데이터랩(12.8) 기준 최근 3년 겨울 스트리밍 TOP100 중 85곡이 3년 연속 순위권이고, 2025년 12월 톱400에 든 그해 겨울 신곡은 2곡뿐이었다', bpm:'70–124 BPM (제안)', usage:'빅밴드 브라스 · 벨/슬레이벨 · 어쿠스틱 드럼 · 코러스 앤섬'},
+ {tag:'Seasonal / Live Band', title:'겨울 시즌 싱글과 밴드 사운드', detail:'12월에 ONF "White"(빅밴드 리메이크), AKMU "손님", CHUU "Christmas Tree", LISA "Christmas Came Early" 등 시즌 싱글이 집중. HYUKOH "33"(11.25, 14곡·73분)과 N.Flying 겨울 싱글처럼 밴드 축도 강하다. 12.13 육성재 "발걸음", 12.14 코이키즈 "White Love"(JP·KR 버전), 12.15 하트오브우먼 "하얀 겨울"·이창섭 "내가 죽으려고 생각한 것은" 리메이크까지 시즌·리메이크 싱글이 이어지고, tripleS Aura 발라드 유닛도 함께 움직임. 멜론 데이터랩(12.8) 기준 최근 3년 겨울 스트리밍 TOP100 중 85곡이 3년 연속 순위권이고, 2025년 12월 톱400에 든 그해 겨울 신곡은 2곡뿐이었다. 12.15 포레스텔라 "This is our Christmas", 12.18 아일릿 "Pop (Holiday Ver.)"(핸드벨 리믹스)·니브 "Christmases", 12.20 장범준 정규 6집 "나의 정원"(18곡, 타이틀 "청보리"·"잊는단 거 지운단 거", LP 단독 실물), 12.21 엠씨더맥스 정규 10집 프로젝트 첫 파트 "파문 piece#1"(타이틀 "겨울나기", 7년 만의 정규작)까지 시즌·밴드 앨범이 이어짐', bpm:'70–124 BPM (제안)', usage:'빅밴드 브라스 · 벨/슬레이벨 · 어쿠스틱 드럼 · 코러스 앤섬'},
  {tag:'Soultronic / Neo R&B', title:'따뜻한 소울과 전자음악의 결합', detail:'TUIDE가 데뷔 앨범에서 공식 설명한 Soultronic 콘셉트. 따뜻한 중저역 보컬, 댐핑감 있는 소울 코드와 전자 리듬 혼합', bpm:'92–118 BPM (제안)', usage:'Rhodes · layered vocal harmony · soft syncopation'},
- {tag:'AI-generated / Suno', title:'AI 생성곡, 차트와 제도 양쪽에 진입', detail:'머무르 "꿈꾸던 어른이 되었나요?"(6.23 발매, 글로리웨이브가 수노로 멜로디·편곡·보컬 생성)가 11.13 멜론 TOP100 1위, 11.29 SBS 인기가요 1위로 AI 활용곡 최초의 지상파 음악방송 1위를 기록. 12.4 유튜브는 완전 AI 생성 음원을 음악 구독 수익 배분에서 제외하고 AI 라벨·가창 음성 탐지를 확대 중이며, 국내 유통사들은 12.14 발매분부터 AI 사용 여부(전체 AI / 일부 공정 / 가수 AI) 기재를 요청. 음저협은 수노와 학습료를 협상 중이고 미합의 시 소송도 검토.', bpm:'— (장르 무관)', usage:'생성 도구는 스케치·보컬 후보 탐색에 쓰고 멜로디·편곡·믹스는 직접 수정 · 크레딧과 프로젝트 파일로 창작 기여 기록 남기기'},
+ {tag:'AI-generated / Suno', title:'AI 생성곡, 차트와 제도 양쪽에 진입', detail:'머무르 "꿈꾸던 어른이 되었나요?"(글로리웨이브가 수노로 멜로디·편곡·보컬 생성)가 11.13 멜론 TOP100 1위, 11.29 SBS 인기가요 1위로 AI 활용곡 최초의 지상파 음악방송 1위를 기록. 12.14 수노가 v6.1·v6.1-wild를 공개(발음·후반부 품질·스템 분리·[대괄호] 프로덕션 큐·MIDI 컨디셔닝 개선, v6.1-wild는 테이크별 변주 확대)하고 12.18 OpenAI ChatGPT 플러그인 디렉터리에 등재. 12.15부터 유튜브 뮤직은 all(전체 AI) 트랙을 구독 수익 정산에서 제외(광고 수익만 가능, partly·none은 유지, 권리사 정정이 자동 판정보다 우선). 12.16 스포티파이는 AI 리믹스 수익을 학습·프롬프트 레퍼런스·스트리밍 3갈래로 나눠 지급하며 Kobalt·Peermusic은 옵트아웃, Merlin은 아티스트 옵트인 방식. 12.18 Wise Music 등 출판사가 수노(3,071곡)·Anthropic(2,764곡)을 캘리포니아 연방법원에 제소.', bpm:'— (장르 무관)', usage:'생성 도구는 스케치·보컬 후보 탐색에 쓰고 멜로디·편곡·믹스는 직접 수정 · 수노 v6.1은 [대괄호] 큐로 구간 연출 · DAW 세션·가사 초안·스템으로 인간 기여 기록 남기기'},
  {tag:'Catalog Revival', title:'13년 전 곡이 1·2위를 다툰다', detail:'베스티 "연애의 조건"(2013)이 숏폼 바이럴로 역주행해 멜론 TOP100 2위, 써클 글로벌 K팝 1위, 빌보드 글로벌 200 3주 연속(최고 145위), 유튜브 뮤직 누적 1억 스트리밍. 써클 기준 상위 400곡 중 발매 18개월 지난 곡 비중은 2025.7 41.9% → 2026.10 58.6%. 다만 이 곡의 저작권은 소니뮤직퍼블리싱(홍콩) 한국지사에 양도돼 역주행 수익이 원작자에게 돌아가지 않는 사례.', bpm:'— (2013년 프로덕션)', usage:'리메이크·샘플링·인터폴레이션 검토 · 원곡 저작권 귀속 먼저 확인 · 후렴 하나로 끝까지 가는 직관적 한글 가사'},
  {tag:'Long-form Structure', title:'숏폼 시대의 3분 28초 정통 구성', detail:'A2O LITE "NEON"(2026.10.13, 이수만 프로듀스·유영진과 Dem Jointz 작사·작곡·편곡)은 2분대 곡이 늘어난 흐름과 반대로 3분 28초 안에 후렴 반복 → 악기 빠진 아카펠라 구간 → 댄스 브레이크 → 고음 확장을 배치. 10.14 멜론 TOP100 1위(발매 29시간, 데뷔곡 최단), 멜론 일간 29일 연속 1위, 12.7 아리랑TV 1위로 음악방송 12관왕.', bpm:'— (원곡 BPM 미확인)', usage:'후렴 반복만으로 끝내지 않기 · 아카펠라/브레이크다운으로 저역 비우기 · 후반 고음 확장'},
- {tag:'Chart Plumbing', title:'국내 스트리밍이 빌보드로 직결', detail:'지니뮤직이 루미네이트와 제휴(2026.12.11)하면서 멜론·플로·지니 3사 데이터가 모두 빌보드 글로벌 200·글로벌 200(미국 제외) 집계에 반영. 빌보드는 2027.1.16 자부터 유료 구독과 광고 기반 스트리밍 환산 비율을 1:2.5에서 1:1.5로 조정하고, 유튜브도 2027년부터 미국 차트에 데이터를 다시 공급.', bpm:'—', usage:'발매 타이밍과 플랫폼별 스트리밍 반응을 국내 차트·글로벌 차트로 나눠 보기'}
+ {tag:'Chart Plumbing', title:'국내 스트리밍이 빌보드로 직결', detail:'지니뮤직이 루미네이트와 제휴(2026.12.11)하면서 멜론·플로·지니 3사 데이터가 모두 빌보드 글로벌 200·글로벌 200(미국 제외) 집계에 반영. 빌보드는 2027.1.16 자부터 유료 구독과 광고 기반 스트리밍 환산 비율을 1:2.5에서 1:1.5로 조정하고, 유튜브도 2027년부터 미국 차트에 데이터를 다시 공급.', bpm:'—', usage:'발매 타이밍과 플랫폼별 스트리밍 반응을 국내 차트·글로벌 차트로 나눠 보기'},
+ {tag:'AI Policy / Detection', title:'AI 음원 등록·탐지 기준이 구체화', detail:'음저협 회원 설문(11.30)에서 73.2%가 AI를 썼거나 쓸 의향, 81.5%가 등록 기준 마련이 시급하다고 답했다. 사후 검증 구상은 국내 탐지 업체 2곳 → 해외 업체 → 작곡가·엔지니어 청음 → DAW 프로젝트 파일 소명 순이며, 허위 등록 시 저작권료 3배 환수. AI 탐지 스타트업 인트랙트는 1.1~11.15 멜론 신규곡 6,652곡 중 114곡(1~2%)에서 AI 생성 신호를 검출, 최근 3개월 판정 34곡 중 AI 사용을 밝힌 곡은 6곡뿐이었다. 12.18 김재원 의원은 저작권법 개정으로 인간 기여 없는 AI 생성물의 등록 금지와 국내 음원 플랫폼 등록·유통 제한 근거를 검토 중이라고 밝혔다.', bpm:'— (장르 무관)', usage:'가사 초안·DAW 프로젝트 파일·세션 기록을 곡별로 보관 · AI 활용 범위를 정직하게 신고 · 수노 출력은 큐베이스에서 편곡·연주·믹스를 덧입혀 인간 기여분을 남기기'},
+ {tag:'2027 Q1 Release Map', title:'1월 4일·18일로 몰린 2027 컴백', detail:'아이유 정규 6집 "Unknown Person"(1.4 18시, 12곡, 타이틀 "Good girl recipe"·전곡 단독 작사, 해외 작곡진 7곡 참여)과 슈퍼주니어-D&E 정규 2집 "THE 15/15 Part 1"(1.4), 원더어택 데뷔 "DEAR TOMORROW"(1.4), NouerA "TOAST"(1.6), oftheblue 데뷔(1.11), ZEROBASEONE 미니 7집 "FINE CONTROL"(1.18, 5인 체제 첫 컴백), 앳하트 미니 2집 "Dear. Eve"(1.18), ONF 미니 10집 "NOCTURNE"(12.21 트레일러 공개, 날짜 미정)가 몰려 있다. 보이드태그는 12.28 프리데뷔 싱글 "Lost in SEOUL city"로 먼저 출사표.', bpm:'—', usage:'1월 첫 2주는 대형 컴백 밀집 구간 · 피칭·데모 제출을 12월 말까지 끝내기 · 1.18 동시 컴백(제로베이스원·앳하트) 대비해 차별화된 레퍼런스 확보'},
+ {tag:'Credit-forward Production', title:'전곡 단독 작사, 연주·프로듀싱 크레딧까지', detail:'아이유는 "Unknown Person" 12곡을 모두 단독 작사하고 해외 작곡진 7곡에 국내 프로듀서(제휘·서동환·Crush·이채규·구름·SUMIN 등)를 섞었다. 스트레이 키즈 "SKZ-REPLAY 2026 Pt.2"(12.17, 21곡) 타이틀 "Irreplaceable"은 방찬·창빈·현진이 작사·작곡한 얼터너티브 록 기반 곡, 슈퍼주니어-D&E "FACE CHECK"는 동해·은혁이 직접 작사·작곡, 폴 블랑코 "24h"는 가야금·아쟁·하프·드럼·베이스까지 직접 연주·프로듀스, 김연우 "REVERSE"는 데뷔 30주년에 맞춰 4곡을 올해~내년 나눠 공개 후 LP로 묶는다.', bpm:'—', usage:'곡별 크레딧을 세분화해 기록 · 파트·선공개 분할 발매로 컴백 전 노출 기간 늘리기 · 셀프 프로듀싱·연주 크레딧을 데모와 함께 제출자료로 정리'}
 ];
 function marketClean(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function marketInit(){
   if(typeof DB==='undefined') return;
-  const TODAY='2026-12-14';
+  const TODAY='2026-12-21';
   const byName=n=>DB.groups.find(g=>(g.name||'').toLowerCase().replace(/[^a-z\d]/g,'')===n.toLowerCase().replace(/[^a-z\d]/g,''));
   MARKET_DEBUTS.forEach(d=>{
     const original=byName(d.name);
@@ -176,7 +233,7 @@ function marketInit(){
   });
   MARKET_RELEASES.filter(x=>x.date<=TODAY).forEach(r=>{const g=byName(r.artist);if(g){g.latestRelease={date:r.date,title:r.title,source:r.url}; if(/pre-debut|unknown|low data|unclear/i.test(g.status||''))g.status='Active';}});
   let tuide=byName('TUIDE');if(tuide){tuide.agency='ABD (HYBE)';tuide.archetype='Soultronic / Soul + Electronic';tuide.mood='Bright / Relaxed / Soulful';tuide.genres='soultronic / neo soul / dance pop';tuide.song1='SUN KISS';tuide.note='2026.08.24 데뷔 / TUNE & PLAY · Yonhap 보도 근거';}
-  let stats=document.getElementById('h-total'); if(stats)stats.title='2026-12-14 기준 보유 DB, 공식 아티스트 전체 명단이 아님';
+  let stats=document.getElementById('h-total'); if(stats)stats.title='2026-12-21 기준 보유 DB, 공식 아티스트 전체 명단이 아님';
   const el=document.getElementById('market-release-list');if(!el)return;
   const total=document.getElementById('market-release-total');if(total)total.textContent=MARKET_RELEASES.length;
   const render=()=>{
